@@ -6,9 +6,6 @@ http://www.eciresults.nic.in/
 
  https://www.eci.gov.in/statistical-report/statistical-reports/
 
- https://lokdhaba.ashoka.edu.in/LokDhaba-Shiny/
-* Candidate lists and Affidavits
-
 Original : https://affidavit.eci.gov.in/
 
 Summary : http://myneta.info/LokSabha2019/
