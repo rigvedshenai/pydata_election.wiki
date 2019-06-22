@@ -6,6 +6,7 @@ http://www.eciresults.nic.in/
 
  https://www.eci.gov.in/statistical-report/statistical-reports/
 
+Candidate Affidavit Data
 Original : https://affidavit.eci.gov.in/
 
 Summary : http://myneta.info/LokSabha2019/
